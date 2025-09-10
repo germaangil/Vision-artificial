@@ -1,0 +1,7 @@
+path: .
+train: train
+val: val
+test: train
+
+names:
+    0: ojos
